@@ -1,6 +1,6 @@
-# Frontend Routes
+== Frontend Routes
 
-### Component organization:
+== Component organization:
 
  * Root
    * App
@@ -8,7 +8,7 @@
      * (main componenet)
      * Footer
 
-proceeding frontend routes will render components between Nav and Footer
+=== proceeding frontend routes will render components between Nav and Footer
  * /
    * Splash Page (homepage)
  * /login
