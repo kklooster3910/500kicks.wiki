@@ -14,7 +14,7 @@ Likes (TBD)
    * Users can favorite a photo that goes into their profile favorites
 Comments (TBD)
    * Users can leave comments on photographs
-   * Photo Categories (TBD)
+Photo Categories (TBD)
    * Users can search and filter by photo categories
    * Users can combine categories for a customized ui experience
 Feed and Profile (TBD)
