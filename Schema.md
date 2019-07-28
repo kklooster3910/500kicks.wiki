@@ -11,7 +11,7 @@ users:
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
-photgraphs:
+photographs:
 
 | column          | d_type   | constraints                    |
 |-----------------|----------|--------------------------------|
@@ -26,7 +26,7 @@ likes:
 | column          | d_type   | constraints                    |
 |-----------------|----------|--------------------------------|
 | id              | integer  | not null, primary key, indexed |
-| photo_id        | integer  | not null, indexed, foreign key |
+| photo_id        | integer  | not null, unique, indexed, foreign key |
 | photographer_id | integer  | not null, indexed, foreign key |
 | created_at      | datetime | not null                       |
 | updated_at      | datetime | not null                       |
@@ -47,6 +47,6 @@ follows:
 | column        | d_type   | constraints                    |
 |---------------|----------|--------------------------------|
 | id            | integer  | not null, primary key, indexed |
-| following_id  | integer  | not null, foreign key, indexed |
+| following_id  | integer  | not null, foreign key, indexed, unique |
 | created_at    | datetime | not null                       |
 | updated_at    | datetime | not null                       |
