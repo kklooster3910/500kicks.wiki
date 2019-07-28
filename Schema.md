@@ -26,7 +26,7 @@ likes:
 | column          | d_type   | constraints                    |
 |-----------------|----------|--------------------------------|
 | id              | integer  | not null, primary key, indexed |
-| liker_id        | integer  | not null, indexed, foreign key |
+| photo_id        | integer  | not null, indexed, foreign key |
 | photographer_id | integer  | not null, indexed, foreign key |
 | created_at      | datetime | not null                       |
 | updated_at      | datetime | not null                       |
