@@ -1,10 +1,10 @@
 # Backend Routes
 
 ## HTML
-  * GET / StaticPagesController#root
+  * GET / StaticPagesController#root - returns home page of "popular today" photos (based on personalized home feed)
 ## API Endpoints
 ### users
- * GET /api/users - returns home page of "popular today" photos (based on personalized home feed)
+ * GET /api/users/:id - profile
  * POST /api/users - sign up
 ### session
  * POST /api/session - log in
@@ -18,5 +18,8 @@
  * POST /api/photographs/:photograph_id/likes - likes a photo
  * DELETE /api/photographs/:photograph_id/likes - unlike said photo
 ### comments
+ * POST /api/photographs/:photograph_id/comments - creates a comment on a photo
+ * DELETE /api/photographs/:photograph_id/comments - deletes comment on photo
+### follows
  * POST /api/photographs/:photograph_id/comments - creates a comment on a photo
  * DELETE /api/photographs/:photograph_id/comments - deletes comment on photo
