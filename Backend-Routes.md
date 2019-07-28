@@ -21,5 +21,6 @@
  * POST /api/photographs/:photograph_id/comments - creates a comment on a photo
  * DELETE /api/photographs/:photograph_id/comments - deletes comment on photo
 ### follows
- * POST /api/photographs/:photograph_id/comments - creates a comment on a photo
- * DELETE /api/photographs/:photograph_id/comments - deletes comment on photo
+ * GET /api/follows/:user_id - gets all follows for a user
+ * POST /api/follows/:user_id - follows another user
+ * DELETE /api/follows/:user_id - unfollows a user
