@@ -41,3 +41,12 @@ comments:
 | commentor_id  | integer  | not null, indexed, foreign key |
 | created_at    | datetime | not null                       |
 | updated_at    | datetime | not null                       |
+
+follows:
+
+| column        | d_type   | constraints                    |
+|---------------|----------|--------------------------------|
+| id            | integer  | not null, primary key, indexed |
+| following_id  | integer  | not null, foreign key, indexed |
+| created_at    | datetime | not null                       |
+| updated_at    | datetime | not null                       |
