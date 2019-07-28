@@ -26,12 +26,15 @@
    * ProfileComponent
    * PhotoIndex
      * PhotoIndexItem
+   *FollowComponent
 
  * /photgraphs/new
    *PhotoForm
 
  */photos/:photoId  (/:user info?)
    *PhotoShow
+   *FollowComponent
+   *UserInfoComponent
 
  * /photos/:photoId/edit
    *photoForm
