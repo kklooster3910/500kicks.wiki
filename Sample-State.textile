@@ -4,17 +4,20 @@
       1: {
         id: 1, 
         title: "The Top of Triple Falls", 
-        photographerId: 11, 
+        photographer_id: 11,
+        users_liked: [1, 25,56] <-- user ids 
       },
       2: {
         id: 2,
         title: "Thunderstruck",
         photographerId: 25,
+        users_liked: [1, 25,56] <-- user ids
       },
       3: {
         id: 3,
         title: "In the Evening Sun",
         photographerId: 11,
+        users_liked: [] <-- user ids
       }
     },
     users: {
@@ -24,7 +27,6 @@
         uploadedPhotos: [1, 3],
         profilePicture: "image url goes here foo",
         follows: [1, 15, 13, 12, 2153],
-        likes: [1, 42, 5, 1, 85, 3234]
       },
       25: {
         id: 25,
@@ -33,7 +35,6 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg", 
         profilePicture: "image url goes here foo",
         follows: [12],
-        likes: [1, 42, 5, 1, 85, 3234]
       }
     },
     photoLikes: {
