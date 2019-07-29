@@ -10,7 +10,7 @@
 
 === following frontend routes will render components between Nav and Footer
  * /
-   * Splash Page (homepage)
+   * Splash Page (homepage) <-- make sure that an exact
 
  * /login
    * SessionForm
