@@ -8,7 +8,7 @@
      * (main componenet)
      * Footer
 
-=== proceeding frontend routes will render components between Nav and Footer
+=== following frontend routes will render components between Nav and Footer
  * /
    * Splash Page (homepage)
 
