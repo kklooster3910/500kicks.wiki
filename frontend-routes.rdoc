@@ -31,7 +31,7 @@
  * /photgraphs/new
    *PhotoForm
 
- */photos/:photoId  (/:user info?)
+ */photos/:photoId  
    *PhotoShow
    *FollowComponent
    *UserInfoComponent
