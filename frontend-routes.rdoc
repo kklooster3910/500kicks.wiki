@@ -22,7 +22,7 @@
    * PhotoIndex
      * PhotoIndexItem
 
- * /users/:userId
+ * /:username
    * ProfileComponent
    * PhotoIndex
      * PhotoIndexItem
