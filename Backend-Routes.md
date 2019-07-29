@@ -16,11 +16,11 @@
  * DELETE /api/photographs/:id - deletes a photo from profile, removes from public feed
 ### likes
  * POST /api/photographs/:photograph_id/likes - likes a photo
- * DELETE /api/photographs/:photograph_id/likes - unlike said photo
+ * DELETE /api/likes/:id - unlike said photo
 ### comments
  * POST /api/photographs/:photograph_id/comments - creates a comment on a photo
- * DELETE /api/photographs/:photograph_id/comments - deletes comment on photo
+ * DELETE /api/comments/:id - deletes comment on photo
 ### follows
  * GET /api/follows/:user_id - gets all follows for a user
  * POST /api/follows/:user_id - follows another user
- * DELETE /api/follows/:user_id - unfollows a user
+ * DELETE /api/follows/:id - unfollows a user< --- :/id
